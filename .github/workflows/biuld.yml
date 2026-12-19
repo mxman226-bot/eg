@@ -20,14 +20,16 @@ jobs:
           distribution: temurin
           java-version: 17
 
+      - name: Prepare web files
+        run: |
+          mkdir www
+          cp index.html app.js db.js firebase.js styles.css www/
+
       - name: Install dependencies
         run: npm install
 
       - name: Add Android platform
         run: npx cap add android
-
-      - name: Generate app icons
-        run: npx capacitor-assets generate --android --iconBackgroundColor '#060d14' --iconBackgroundColorDark '#060d14'
 
       - name: Sync web files
         run: npx cap sync android
