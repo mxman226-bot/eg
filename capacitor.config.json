@@ -1,6 +1,6 @@
 {
   "appId": "com.mohamedayman.chemistry",
-  "appName": "منصة الكيمياء",
+  "appName": "Dr Mohamed Ayman",
   "webDir": "www",
   "backgroundColor": "#060d14",
   "server": { "androidScheme": "https" }
