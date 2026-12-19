@@ -1,0 +1,7 @@
+{
+  "appId": "com.mohamedayman.chemistry",
+  "appName": "منصة الكيمياء",
+  "webDir": "www",
+  "backgroundColor": "#060d14",
+  "server": { "androidScheme": "https" }
+}
